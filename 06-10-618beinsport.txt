@@ -1,0 +1,40 @@
+#EXTM3U
+#EXTINF:-1, https://al-ekhbaria-prod-dub.shahid.net:443/out/ RenjbaR Sports ipTV Asas
+v1/9885cab0a3ec4008b53bae57a27ca76b/index_4.m3u8
+https://t.me/iptv7778
+#EXTM3U
+#EXTINF:-1
+-1,https://t.me/iptv7778#
+id="beinsportsnews.qa",
+tvg-logo="http://138.199.27.237:8080/0tv_logo/110.png"
+EXTINF:
+ group-title="BEIN SPORT HD"
+ انضم البنا
+ tvg- beIN Sports News HD http://m3u.tz-m3u.info/hil_586844/SAW3R8t l/28939 #EXTINF:-1 group-title="BEIN SPORT HD" tvg-logo="http://138.199.27.237:8080/0tv_logo/110.png" tvg. 1d="beinsportsnews.qa" , beIN Sports News UHD http://m3u.t2-m3u.info/hil_586844/SAW3R8t l/44 #EXTINF:-1 group-title="BEIN SPORT HD" tvg-logo="http://138.199.27.237:8080/etv_logo/400.png" tvg-1d="beinsportsglobal.qa" ,beIN Sports Global HD
+http://m3u.tz-m3u.info/hil_586844/SAW3R8t l/28938
+#EXTINF:-1 group-title="BEIN SPORT HD"
+tvg-Logo="http://138.199.27.237:8080/0tv logo/400.png" tvg-1d="beinsportsglobal.qa" ,beIN Sports GLobal UHD
+http://m3u.tz-m3u.info/hil 586844/SAW3R8t l/43
+#EXTINF:-1 group-title="BEIN SPORT HD"
+tvg-logo="http://138.199.27.237:8080/BEIN/bein-sport/BIN4K.png" tvg- id="beinsports4k.qa", beIN. ULTRA UHD
+http://m3u.t2-m3u.info/hil 586844/SAW3R8tl/312095
+#EXTINF:-1 group-title="BEIN SPORT HD"
+tvg.logo="htip://138.199.27.237:8080/0tv logo/400.png",beIN REPLAY FINAL UCL
+http://m3u.tz-m3u.info/hil 586844/SAW3R8tl/235750
+#EXTINF:-1 group title="BEIN SPORT HD"
+tvg-logo="htip://138.199.27.237:8080/otv logo/400.png", beIN REPLAY FINAL FA CUP
+http://m3u.tz-m3u.info/hil 586844/SAW3R8t1/235755
+#EXTINF: 1 group-tatle="BEIN SPORT HD"
+tvg-logo="http://138.199.27.237:8080/BEIN/BEIN.TOD/Lod360.png", TOD 360 HD
+http://m3u.t2-m3u.into/hil 586844/SAW3R81l/341757
+#EXTINF: 1 group-title="BEIN SPORT HD"
+tvg logo-"htip://138.199.27.237:8080/BEIN/Dein-sport/BEINSPORTIHD.png" tvg
+id="beinsports.qa" DeIN Sports 1 HD
+http://m3u.t2-m3u.into/hal 586841/SAW3R8tL/1
+#EXTINF:1 group-ttle="BEIN SPORT HD Ivg-loge-"htip://138.190.27.237:8080/BEIN/pein-sport/BEINSPORTIHD. png" tvg
+id "beinsportsmaxd.4a",BeIN Sports 1
+htlpi//m3.12 m30.1info/hi1 580844/SAW3R81L/534831
+#EXTINF: 1 group-t:le "BEIN SPORT HD
+tvg-togothttp://138.199.27.237:HO80/BEIN/hein sport BEINSPORTIHD.png tvg
+#EXTINF:-1 ,Zee Madhya Pradesh Chhattisgarh
+https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8
